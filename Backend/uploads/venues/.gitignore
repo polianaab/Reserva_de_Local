@@ -1,0 +1,8 @@
+# Ignorar todas as imagens
+*
+
+# Exceto este arquivo
+!.gitignore
+
+# Exceto o README (se houver)
+!README.md
